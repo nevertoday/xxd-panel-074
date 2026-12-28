@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-074"
-  short_description: "情绪图标志：把照片的主体、关系和情绪提炼成一枚正面伪 3D 的圆角方形品牌图标"
+  short_description: "圆角大方块·哑光伪立体·石膏扩香石：把照片的主体、关系和情绪提炼成一枚正面伪 3D 的圆角方形品牌图标"
   default_prompt: "Use $xxd-panel-074 to turn my photo into Mood Icon Journal artwork."
 
 policy:

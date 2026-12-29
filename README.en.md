@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 074｜Mood Icon Journal
+# XXD Panel 074｜Rounded Square · Matte Pseudo-3D · Plaster Diffuser Stone
 
 **Distils the subject and mood of your photo into one front-facing, matte, layered rounded-square icon.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Flat clouds, petals and brushstrokes all get tucked into a rounded square and swell up into soft volume. With that fine matte finish, the whole thing reads like a little relief carved out of plaster.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Pale slopes keep black type clear"><br><strong>Pale slopes keep black type clear</strong><br>In the East Lake Spring Stamen piece, “22人美术书法作品邀请展” (an invitation exhibition of painting and calligraphy by 22 artists) runs down the scroll on the left. Both the scroll and the white blossoms crowd into the left half, while the right-hand slopes stay pale and free of branches. That keeps the big black title characters “东湖春蕊” (East Lake Spring Stamen) and the red seal crisp and easy to read on the right, so even dense flowers never cover the type.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="Pastel strokes pinched into clay slabs"><br><strong>Pastel strokes pinched into clay slabs</strong><br>Look at “In the Realm of No Image”: the fuzzy blocks of colour curl up into three-dimensional clay slabs. Down in the bottom-right corner, thick orange-red slabs stack tightly with deep shadows between them, anchoring the piece with real weight. Along the middle left and bottom, thin cream edges spread out softly, so the whole square feels relaxed and alive.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Split the job cleanly between the frame and what sits inside it. Let the front-facing rounded square hold the base steady, while the scene inside grabs attention with matte pseudo-3D and brighter, purer colours drawn from the original, using front-to-back occlusion to build thickness. As long as the outer box holds steady, the forms inside can swell as boldly as they like without the layout falling apart.
+
+Copy this line:
+
+> A standard 1:1 front-facing rounded square with clean negative space all around, the subject inside rendered as a matte pseudo-3D sculpture layered with front-to-back occlusion for depth, in brighter, purer colours drawn from the original image.
+
+**When to use it:** Images with a clear focal colour: a single flower, a pastry, or a poster with only a few elements.
+
+**Formerly:** Mood Icon Journal<br>**Keywords:** Standard rounded square · Front-facing 2.5D · Core relationship · Continuous overlap · Photo-derived colour · Matte sculpture
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 074 prompt.
 
-- **What it looks like:** The design holds a single icon: its frame is always a square with equal sides and even rounded corners, seen straight on, like a well-formed app icon. Inside, the fewest key elements rebuild the photo's subject, action and relationship, with overlap, thickness and low relief joined into one continuous 3D space that still reads at small sizes. The surfaces are soft, finely sculpted and matte, with no shine, plastic-toy or jelly-glass look. Colours come only from the photo, brightened and cleaned to feel more alive. The icon sits on wide clean whitespace, with at most a little fine text outside the frame.
-- **Keywords:** Standard rounded square · Front-facing 2.5D · Core relationship · Continuous overlap · Photo-derived colour · Matte sculpture
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

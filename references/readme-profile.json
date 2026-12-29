@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 074｜Mood Icon Journal: distils the subject, action, relationship and mood of a photo into one original front-facing pseudo-3D (2.5D) icon inside a fixed, perfectly square rounded-corner frame like a high-end app icon — never stretched, tilted or reshaped — with a few key elements given real thickness, overlap, soft facets and low relief in one continuous space, a clear silhouette that still reads when small, matte, softly sculpted surfaces (not glossy plastic, jelly glass or metal), colours derived only from the photo and brightened and cleaned, and the icon alone on wide clean whitespace with at most a little fine editorial text outside it. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-074 or asks for app-icon style, rounded-square 2.5D icon or brand icon concepts from a photo.",
+  "skill_description": "XXD Panel 074｜Rounded Square · Matte Pseudo-3D · Plaster Diffuser Stone: distils the subject, action, relationship and mood of a photo into one original front-facing pseudo-3D (2.5D) icon inside a fixed, perfectly square rounded-corner frame like a high-end app icon — never stretched, tilted or reshaped — with a few key elements given real thickness, overlap, soft facets and low relief in one continuous space, a clear silhouette that still reads when small, matte, softly sculpted surfaces (not glossy plastic, jelly glass or metal), colours derived only from the photo and brightened and cleaned, and the icon alone on wide clean whitespace with at most a little fine editorial text outside it. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-074 or asks for app-icon style, rounded-square 2.5D icon or brand icon concepts from a photo. Formerly Mood Icon Journal.",
   "short_description": "圆角大方块·哑光伪立体·石膏扩香石：把照片的主体、关系和情绪提炼成一枚正面伪 3D 的圆角方形品牌图标",
   "zh-CN": {
     "name": "圆角大方块·哑光伪立体·石膏扩香石",
@@ -42,7 +42,24 @@
     ]
   },
   "en": {
-    "name": "Mood Icon Journal",
+    "name": "Rounded Square · Matte Pseudo-3D · Plaster Diffuser Stone",
+    "old_name": "Mood Icon Journal",
+    "open": "Flat clouds, petals and brushstrokes all get tucked into a rounded square and swell up into soft volume. With that fine matte finish, the whole thing reads like a little relief carved out of plaster.",
+    "points": [
+      {
+        "title": "Pale slopes keep black type clear",
+        "text": "In the East Lake Spring Stamen piece, “22人美术书法作品邀请展” (an invitation exhibition of painting and calligraphy by 22 artists) runs down the scroll on the left. Both the scroll and the white blossoms crowd into the left half, while the right-hand slopes stay pale and free of branches. That keeps the big black title characters “东湖春蕊” (East Lake Spring Stamen) and the red seal crisp and easy to read on the right, so even dense flowers never cover the type.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "Pastel strokes pinched into clay slabs",
+        "text": "Look at “In the Realm of No Image”: the fuzzy blocks of colour curl up into three-dimensional clay slabs. Down in the bottom-right corner, thick orange-red slabs stack tightly with deep shadows between them, anchoring the piece with real weight. Along the middle left and bottom, thin cream edges spread out softly, so the whole square feels relaxed and alive.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "Split the job cleanly between the frame and what sits inside it. Let the front-facing rounded square hold the base steady, while the scene inside grabs attention with matte pseudo-3D and brighter, purer colours drawn from the original, using front-to-back occlusion to build thickness. As long as the outer box holds steady, the forms inside can swell as boldly as they like without the layout falling apart.",
+    "trick_prompt": "A standard 1:1 front-facing rounded square with clean negative space all around, the subject inside rendered as a matte pseudo-3D sculpture layered with front-to-back occlusion for depth, in brighter, purer colours drawn from the original image.",
+    "when": "Images with a clear focal colour: a single flower, a pastry, or a poster with only a few elements.",
     "tagline": "Distils the subject and mood of your photo into one front-facing, matte, layered rounded-square icon.",
     "look": "The design holds a single icon: its frame is always a square with equal sides and even rounded corners, seen straight on, like a well-formed app icon. Inside, the fewest key elements rebuild the photo's subject, action and relationship, with overlap, thickness and low relief joined into one continuous 3D space that still reads at small sizes. The surfaces are soft, finely sculpted and matte, with no shine, plastic-toy or jelly-glass look. Colours come only from the photo, brightened and cleaned to feel more alive. The icon sits on wide clean whitespace, with at most a little fine text outside the frame.",
     "traits": [
@@ -65,16 +82,33 @@
     ]
   },
   "ja": {
-    "name": "感情アイコン手帳",
-    "tagline": "写真の主役と気分を、正面から見たマットで奥行きのある角丸正方形のアイコン一つに凝縮します。",
+    "name": "大きな角丸の四角・マットな擬似立体・石膏アロマストーン",
+    "old_name": "感情アイコン手帳",
+    "open": "平面の雲や霧、花びら、筆の跡が、角丸の四角の中にまとまってぷっくり浮き上がっています。表面はきめ細かなマットな質感で、石膏で彫った小さなレリーフのようです。",
+    "points": [
+      {
+        "title": "淡い斜面で黒文字を引き立てる",
+        "text": "「东湖春蕊」の1枚では、左の紙の巻物に「22人美术书法作品邀请展」（22人の美術・書道作品の招待展）の文字が入っています。紙の巻物と白い花は左半分に寄せてあり、右半分の斜面は淡い色で、花の枝は重ねていません。そこに黒い文字と赤い印がすっきり収まるので、花がどれだけ混み合っていても文字に重なりません。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "パステルの筆の跡をつまんで形にした粘土片",
+        "text": "「无象之境」（形のない世界）の1枚では、もともとふわふわしていた色のかたまりが、くるんと巻いた立体の粘土片になっています。右下の厚みのあるオレンジレッドの粘土片はぎゅっと重なり、影も深くてどっしりした印象です。一方で左の中ほどと底のあたりは、オフホワイトの縁が薄く広がっていて、おかげで全体が固くならず、ふっと軽やかにほぐれています。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "このタイプのプロンプトは、外枠と中の役割を分けるのがコツです。角丸の四角は土台に徹して正面・水平な目線を守り、中はマットな擬似立体と、元の画像から純度を上げた明るい色で見せ場をつくります。厚みは前後の重なりで出します。枠が安定していれば、中がどれだけ盛り上がっても散らかりません。",
+    "trick_prompt": "標準1:1、正面・水平な目線の角丸の四角。内部はマットな擬似3Dの彫刻で主体を表し、前後の重なりで層をつくる。元の画像から純度を上げた明るい色を取り出し、まわりに余白をとる。",
+    "when": "色に見せ場がある画像に向いています。1輪の花、1つのお菓子、要素の少ないポスターなど。",
+    "tagline": "写真の主体と雰囲気を、正面向きでマットな、立体感と重なりのある角丸の四角いアイコン1つに凝縮します。",
     "look": "画面にあるのはアイコン一つだけです。外枠は常に四辺が等しく角の丸みが揃った正面向きの角丸正方形で、きちんとしたアプリアイコンのようです。枠の中では、最小限の要素で写真の主役、動き、関係を組み直し、前後の重なり、厚み、浅い浮き彫りが一つの続いた立体空間をつくり、小さくしても見分けがつきます。表面は細やかで柔らかなマットな彫刻のようで、光沢やプラスチックのおもちゃ、ゼリー状のガラスの感じはありません。色は写真だけから導き、明るく澄ませて生き生きさせます。アイコンのまわりは広くきれいな余白で、文字があっても枠の外に小さく上品に置くだけです。",
     "traits": [
-      "正しい角丸正方形",
-      "正面の2.5D",
-      "中心となる関係",
-      "続いた重なり",
-      "写真由来の配色",
-      "マットな彫刻感"
+      "標準的な角丸の四角",
+      "正面向きの擬似立体",
+      "要素同士の核となる関係",
+      "前後に続く重なり",
+      "元の画像からの配色",
+      "マットな彫刻"
     ],
     "good": [
       "主役と小さな物語がはっきりした写真：魚を抱えた猫、雨の中で傘をさす人、窓辺の鉢植え",
@@ -88,16 +122,33 @@
     ]
   },
   "ko": {
-    "name": "감정 아이콘 저널",
-    "tagline": "사진의 주인공과 분위기를 정면에서 본, 무광의 입체감 있는 둥근 정사각형 아이콘 하나로 압축합니다.",
+    "name": "둥근 모서리 사각형 · 무광 유사 입체 · 석고 방향제",
+    "old_name": "감정 아이콘 저널",
+    "open": "납작하던 구름과 안개, 꽃잎, 붓자국이 둥근 모서리 정사각형 안에 모여 봉긋하게 솟아올랐어요. 표면은 고운 무광이라 석고를 깎아 만든 작은 부조처럼 보여요.",
+    "points": [
+      {
+        "title": "검은 글자를 살리는 옅은 언덕",
+        "text": "'东湖春蕊'(동호의 봄 꽃술) 그림에서는 '22人美术书法作品邀请展'(22인 미술·서예 작품 초대전)이라는 문구가 왼쪽 두루마리에 인쇄돼 있어요. 두루마리와 흰 꽃은 모두 왼쪽 절반에 몰려 있고, 오른쪽 절반 언덕은 색이 옅고 꽃가지가 복잡하게 들어가 있지 않아요. 그래서 검은 글자와 붉은 도장이 또렷하게 살아나고, 꽃이 아무리 빼곡해도 글자를 가리지 않아요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "파스텔 붓자국으로 빚은 도자기 조각",
+        "text": "'无象之境'(형상 없는 세계) 그림에서는 원래 보송보송하던 색면이 입체 점토 조각처럼 말려 있어요. 오른쪽 아래의 두꺼운 주황빛 붉은 조각들은 촘촘하게 겹쳐 있고 그림자도 깊어 묵직해 보여요. 반면 왼쪽 가운데와 아래쪽의 아이보리빛 가장자리는 얇게 펼쳐져 있어, 전체가 답답하지 않고 자연스럽게 숨통이 트여요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "이런 그림을 만들 때는 바깥 틀과 안쪽 장면의 역할을 나눠 주세요. 둥근 모서리 정사각형 틀은 정면 시점을 흔들림 없이 잡아 주며 바탕 역할만 맡고, 안쪽은 무광 유사 입체와 순도를 높인 밝은 색으로 시선을 끈 뒤 앞뒤 겹침으로 두께감을 쌓는 거예요. 틀이 단단히 잡혀 있으면 안쪽이 아무리 봉긋하게 튀어나와도 산만해지지 않아요.",
+    "trick_prompt": "표준 1:1 정면 시점의 둥근 모서리 정사각형, 내부는 무광 유사 3D 조형으로 피사체 표현, 앞뒤 겹침으로 깊이감 형성, 원본에서 순도를 높인 밝은 색 추출, 주변 여백 유지.",
+    "when": "포인트 색이 뚜렷한 이미지: 꽃 한 송이, 디저트 한 조각, 또는 요소가 많지 않은 포스터.",
+    "tagline": "사진 속 피사체와 분위기를 정면 시점의 둥근 모서리 정사각형 아이콘 하나로 압축해, 무광 질감과 입체적인 깊이감을 살립니다.",
     "look": "화면에는 아이콘 하나만 있습니다. 바깥 틀은 언제나 네 변이 같고 모서리 둥글기가 고른 정면 시점의 둥근 정사각형으로, 잘 다듬어진 앱 아이콘 같습니다. 틀 안에서는 최소한의 핵심 요소로 사진의 주인공, 동작, 관계를 다시 세우고, 앞뒤 겹침과 두께, 얕은 부조가 하나로 이어진 입체 공간을 만들어 작게 줄여도 알아볼 수 있습니다. 표면은 섬세하고 부드러운 무광 조각 느낌으로, 반짝임이나 플라스틱 장난감, 젤리 유리 같은 느낌이 없습니다. 색은 사진에서만 끌어와 밝고 맑게 다듬어 더 생기 있게 만듭니다. 아이콘 주변은 넓고 깨끗한 여백이며, 글자가 있다면 틀 밖에 작고 정갈하게만 둡니다.",
     "traits": [
-      "표준 둥근 정사각형",
-      "정면 2.5D",
-      "핵심 관계",
-      "이어진 겹침",
-      "사진에서 온 색",
-      "무광 조각"
+      "표준 둥근 모서리 정사각형",
+      "정면 유사 입체",
+      "핵심 요소 관계",
+      "앞뒤 겹침",
+      "원본 배색",
+      "무광 조형"
     ],
     "good": [
       "주인공과 작은 이야기가 분명한 사진: 생선을 안은 고양이, 빗속에 우산 쓴 사람, 창가의 화분",
@@ -111,15 +162,32 @@
     ]
   },
   "ar": {
-    "name": "دفتر أيقونات المزاج",
-    "tagline": "يختزل العنصر الرئيسي ومزاج صورتك في أيقونة واحدة مربعة مستديرة الزوايا، أمامية مطفأة اللمعان ومتعددة الطبقات.",
+    "name": "مربع مستدير الزوايا · نحت مطفأ شبه ثلاثي الأبعاد · جبس معطّر",
+    "old_name": "دفتر أيقونات المزاج",
+    "open": "العناصر المسطحة من غيوم وضباب وبتلات وضربات فرشاة شُكّلت كلها داخل مربع مستدير الزوايا، فانتفخت وبرزت. سطحه ذو ملمس مطفأ ناعم، يبدو كنحت بارز صغير من الجبس.",
+    "points": [
+      {
+        "title": "سفح فاتح للنص الأسود",
+        "text": "في عمل «东湖春蕊» (سداة ربيع البحيرة الشرقية)، طُبعت عبارة «22人美术书法作品邀请展» (معرض لفنون الرسم والخط بدعوة خاصة لـ 22 فناناً) على لفة الورق في اليسار. لفة الورق والزهور البيضاء كلها مزدحمة في النصف الأيسر، بينما يأتي السفح في النصف الأيمن فاتح اللون وخالياً من أغصان الزهور. لذا تظهر الحروف السوداء والختم الأحمر فوقه بوضوح، ومهما كثُفت الزهور، فلن تحجب النص.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "ضربات باستيل صارت قطعاً خزفية",
+        "text": "في عمل «无象之境» (عالم بلا صورة)، التفّت بقع اللون الناعمة ذات الملمس الزغبي في الأصل لتصبح شرائح طين مجسمة. الشرائح السميكة باللون البرتقالي المحمر في الزاوية السفلية اليمنى تتراكب بإحكام وظلالها عميقة، فتبدو ثقيلة وراسخة. أما الحواف العاجية في منتصف الجهة اليسرى وأسفل التكوين فتنبسط رقيقةً، فتمنح الشكل كله خفة وحياة.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "في هذا النوع من الصور، وزّع الأدوار بوضوح بين الإطار والمشهد الداخلي: يقتصر دور المربع المستدير الزوايا على التثبيت والحفاظ على المنظر الأمامي على مستوى النظر، بينما يتولى الداخل لفت النظر عبر النحت المطفأ شبه ثلاثي الأبعاد والألوان المضيئة المنقّاة، مع إبراز السماكة بتداخل العناصر من الأمام والخلف. متى ثبت الإطار، لا يبدو الداخل فوضوياً مهما برز وتجسّم.",
+    "trick_prompt": "مربع مستدير الزوايا قياسي بنسبة 1:1 وبمنظر أمامي على مستوى النظر، يعرض العنصر الرئيسي في الداخل على هيئة نحت مطفأ شبه ثلاثي الأبعاد (3D)، ويصنع الطبقات عبر تداخل العناصر من الأمام والخلف، مع استخلاص الألوان المضيئة من الصورة الأصلية وتنقيتها وترك فراغ نظيف حول جميع الجوانب.",
+    "when": "صور ذات تركيز لوني واضح: زهرة واحدة، أو قطعة حلوى، أو ملصق قليل العناصر.",
+    "tagline": "يختزل العنصر الرئيسي وإحساس الصورة في أيقونة واحدة مربعة مستديرة الزوايا، بمنظر أمامي وملمس مطفأ وطبقات بارزة.",
     "look": "يحمل التصميم أيقونة واحدة فقط: إطارها دائماً مربع متساوي الأضلاع بزوايا مستديرة متماثلة، يُرى من الأمام مباشرة، كأيقونة تطبيق متقنة. في الداخل تعيد أقل العناصر الأساسية بناء العنصر الرئيسي وحركته وعلاقته، مع تراكب وسماكة ونقش بارز خفيف تجتمع في فضاء مجسّم واحد متصل يبقى مقروءاً حتى بحجم صغير. الأسطح ناعمة منحوتة بدقة ومطفأة، بلا لمعان ولا مظهر لعبة بلاستيكية أو زجاج هلامي. الألوان مستمدة من الصورة وحدها، مرفوعة الإشراق ومصفّاة لتبدو أكثر حيوية. وتقف الأيقونة على فراغ واسع نظيف، ولا يظهر النص إن وُجد إلا قليلاً وبحرف رقيق خارج الإطار.",
     "traits": [
       "مربع قياسي مستدير الزوايا",
-      "2.5D أمامي",
-      "علاقة محورية",
-      "تراكب متصل",
-      "ألوان من الصورة",
+      "منظر أمامي شبه ثلاثي الأبعاد",
+      "علاقة جوهرية بين العناصر",
+      "تداخل العناصر من الأمام والخلف",
+      "ألوان من الصورة الأصلية",
       "نحت مطفأ"
     ],
     "good": [
